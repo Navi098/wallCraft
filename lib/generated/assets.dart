@@ -16,6 +16,8 @@ class Assets {
   static const String imageTrending = "assets/images/ic_hot.png";
   static const String imageRecent = "assets/images/ic_vector.png";
   static const String imageNew = "assets/images/ic_new.png";
+  static const String imageSplashBackGround =  "assets/images/ic_splash.png";
+  static const String imageFrame  = "assets/images/ic_frame.png";
 
 
 }

@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:get/get.dart';
 import '../../utils/utils.dart' show Utils;
 import 'controller/home_screen_controller.dart';
 import '../../common_widget/main_app_bar.dart';
-import '../../utils/string.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 
 class HomeScreen extends GetView<HomeScreenController> {
